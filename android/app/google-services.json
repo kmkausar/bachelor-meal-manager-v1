@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "92518832049",
+    "project_id": "com-example-myapplicatio-4cfdf",
+    "storage_bucket": "com-example-myapplicatio-4cfdf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92518832049:android:e2d7260e39ee0804dc0f90",
+        "android_client_info": {
+          "package_name": "com.example.bachelor_meal_manager_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl9MvIcFDDPDoRWXOf7dklraq9fq0KfEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92518832049:android:496c2c8517880a71dc0f90",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl9MvIcFDDPDoRWXOf7dklraq9fq0KfEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

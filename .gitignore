@@ -1,0 +1,42 @@
+﻿# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+build/
+coverage/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local configuration
+**/local.properties
+**/key.properties
+
+# Signing keys and private credentials
+**/*.jks
+**/*.keystore
+**/*service-account*.json
+**/*private-key*.json
+.env
+.env.*
+
+# Emulator logs
+/emulator-*-log.txt
+
+# Temporary files
+/cd
+/dir
+/flutter
+
+# OS files
+.DS_Store
+Thumbs.db
+
+/emulator-log.txt
+
+/ios/Flutter/ephemeral/
+/macos/Flutter/ephemeral/
